@@ -1,0 +1,9 @@
+/* Linked from index.html rather than bundled. The build makes URLs in the bundled stylesheet relative,
+   so the font was missing on pages such as /services/seo when they were opened directly. */
+@font-face {
+  font-family: "BDO Grotesk";
+  src: url("BDOGrotesk-VF.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+}
